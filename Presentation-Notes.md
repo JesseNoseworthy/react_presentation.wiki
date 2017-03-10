@@ -1,6 +1,3 @@
-
-# React Presentation 
-
 ## The Problem
 
 #### A traditional website
